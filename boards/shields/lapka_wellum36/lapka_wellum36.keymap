@@ -243,7 +243,7 @@ _ LCTRL     _ Z         _ X         _ C         _ V         ___         ___     
             bindings = <
 _ N5        _ N1        _ N2        _ N3        _ N4        BT_Toggle   BT_1        BT_2           BT_3        BT_Clear
 _ N0        _ N6        _ N7        _ N8        _ N9        ___         ___         ___            ___         ___
-_ G         _ J         _ I         _ M         _ T         _ KP_NUM    ___         &studio_unlock &sys_reset  &bootloader
+_ G         _ J         _ I         _ M         _ T         _ KP_NUM    ___          &sys_reset  &bootloader
                         _ ESC       _ RET       ______      ______      ______      ___
             >;
         };
